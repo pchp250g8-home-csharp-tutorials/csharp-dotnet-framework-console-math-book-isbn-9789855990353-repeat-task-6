@@ -1,1 +1,1 @@
-# Repeat-Task-6
+Repeat-Task-6. C# Tutorials. Math. Word Problems. DotNetFrameWork Platform. Simple input/output. Console Application
