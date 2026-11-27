@@ -26,6 +26,7 @@ namespace Repeat_Task_6_en
                 }
 
             }
+            Console.WriteLine("The number of specified values is:{0}", n);
             Console.WriteLine("The sum of the given numbers is equal to:{0}", nSum);
             Console.WriteLine("The product of the given numbers is equal to:{0}", nProduct);
             Console.Read();

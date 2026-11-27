@@ -2,6 +2,6 @@
   <Folder Name="/Solution Items/">
     <File Path="Repeat-Task-6.txt" />
   </Folder>
-  <Project Path="Repeat-Task-6-en/Repeat-Task-6-en.csproj" />
-  <Project Path="Repeat-Task-6-ru/Repeat-Task-6-ru.csproj" />
+  <Project Path="Repeat-Task-6-en/Repeat-Task-6-en.csproj" Id="478c5234-3826-476b-8452-94d9aa3c1af1" />
+  <Project Path="Repeat-Task-6-ru/Repeat-Task-6-ru.csproj" Id="16ebe34d-733e-4b0f-9910-312206c8ba51" />
 </Solution>

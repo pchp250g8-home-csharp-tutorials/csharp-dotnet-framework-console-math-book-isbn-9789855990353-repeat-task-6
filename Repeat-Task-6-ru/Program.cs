@@ -26,6 +26,7 @@ namespace Repeat_Task_6_ru
                 }
 
             }
+            Console.WriteLine("Количество указанных чисел:{0}", n);
             Console.WriteLine("Сумма указанных чисел равна:{0}", nSum);
             Console.WriteLine("Произведение указанных чисел равно:{0}", nProduct);
             Console.Read();
